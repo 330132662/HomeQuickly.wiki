@@ -1,0 +1,1 @@
+本demo用于快速搭建android app 首页，导入androidstudio稍作配置修改直接可跑。只更新  不管之前的bug。
